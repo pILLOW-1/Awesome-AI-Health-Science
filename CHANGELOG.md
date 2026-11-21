@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-11-22 — Frontier review
+
+- Reviewed primary-source developments posted after the 2026-11-07 snapshot; added five research entries, one public task-dataset entry and two code/tool resources.
+- Added TriSCOPE with donor-level modeling, six AD single-nucleus cohorts and genetic colocalization; kept prediction and shared genetic signals separate from causal or diagnostic validation, and recorded controlled cohort access.
+- Added a human subcellular spatial tau-vulnerability preprint and its linked public Zenodo resources; marked its postmortem trajectories, co-expression and genotype interactions as association evidence rather than signaling direction or therapeutic mechanism.
+- Added Loki2/UniSeg while separating measured from histology-inferred molecular attributes and retrospective benchmarks from prospective clinical validation; no complete UniSeg dataset, code or weights release was located at review.
+- Added the three-cohort Beyond Consensus pathology study; noted that more stable expert consensus did not improve outcome association in its first two cohorts and that outcome association is not diagnostic correctness or patient benefit.
+- Added SciWorkBench’s 98-task study and current ten-task MIT code/documentation release, including Docker/API requirements, third-party asset terms, verifier-version boundaries and the gap between automated scores and scientific validity.
+- Updated SEA-AD for the official November 2026 release of processed snATAC-seq across ten brain regions, retaining the distinction between open processed data and controlled individual-level raw/genetic resources.
+- Regenerated `CATALOG.md`, `allinone.md` and `dist/catalog.json`; passed repository checks with 64 research items, 25 datasets, 28 tools, seven collections and eight routes.
+
 ## 2026-11-07 — Frontier review
 
 - Reviewed primary-source developments posted after the 2026-10-23 snapshot; added six research entries and two public code resources.

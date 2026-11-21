@@ -1,6 +1,6 @@
 # AI Health & Science Atlas / 生物医学 AI 研究地图
 
-Verified snapshot / 核查快照：2026-11-07
+Verified snapshot / 核查快照：2026-11-22
 
 Public primary sources only. Not a systematic review or medical advice. / 仅整理公开原始来源；非系统综述或医疗建议。
 
@@ -38,7 +38,7 @@ Few donors, postmortem snapshots, treatment/age/batch confounding.
 
 Triangulate genetic, spatial and intervention evidence; validate in human-derived cells and multiple donors.
 
-Studies: Single-cell AD atlas · Mathys (2019); Multiregion AD atlas · Mathys (2024); BEYOND · Cellular communities (2024); PICALM · Microglial mechanism (2025); PHGDH · Non-enzymatic AD mechanism (2025); PASCode (2026); GAGE-seq / Hicformer (2026); Spatial proximity to AD pathology (2026); ADVISE · Context-specific AD progression (2026); SpaceDX · Spatial differential expression (2026); Prospective uncertainty-aware SPMS classification (2026); Rheumatoid arthritis synovial atlas (2023); Spatial diabetic kidney atlas (2026)
+Studies: Single-cell AD atlas · Mathys (2019); Multiregion AD atlas · Mathys (2024); BEYOND · Cellular communities (2024); PICALM · Microglial mechanism (2025); PHGDH · Non-enzymatic AD mechanism (2025); PASCode (2026); GAGE-seq / Hicformer (2026); Spatial proximity to AD pathology (2026); ADVISE · Context-specific AD progression (2026); SpaceDX · Spatial differential expression (2026); TriSCOPE · Genetically anchored AD programs (2026); Subcellular spatial tau vulnerability in AD (2026); Prospective uncertainty-aware SPMS classification (2026); Rheumatoid arthritis synovial atlas (2023); Spatial diabetic kidney atlas (2026)
 
 ### 02 预测干预后的细胞变化 / Predict cellular responses to interventions
 
@@ -242,7 +242,7 @@ Large-file I/O, site bias, weak labels and unstable explanations.
 
 Hold out patients/sites, test interpretable features and connect spatial or molecular validation.
 
-Studies: UNI (2024); CONCH (2024); CellBridge (2026); SPARK (2026)
+Studies: UNI (2024); CONCH (2024); CellBridge (2026); Loki2 · Single-cell pathology foundation model (2026); Beyond Consensus · Pathology reference standards (2026); SPARK (2026)
 
 ### 08 让科研助手可执行、可审计 / Make scientific assistants executable and auditable
 
@@ -276,7 +276,7 @@ Unsupported citations, silent code errors, verifier bias and sensitive data.
 
 Preserve execution traces and versions; validate tasks and actions; scope permissions and sandbox code.
 
-Studies: Biomni (2026); CellVoyager (2026); BioMedAgent (2026); Paper2Agent (2026); ScienceBuddy (2026); SMART · Agentic discovery transfer (2026); GENOAR · Omnicell navigation (2026); Real PMIDs, Wrong Papers (2026)
+Studies: Biomni (2026); CellVoyager (2026); BioMedAgent (2026); Paper2Agent (2026); ScienceBuddy (2026); SciWorkBench (2026); SMART · Agentic discovery transfer (2026); GENOAR · Omnicell navigation (2026); Real PMIDs, Wrong Papers (2026)
 
 ## Papers / 论文
 
@@ -2640,6 +2640,206 @@ Calling this a causal representation model does not biologically validate inferr
 
 [Primary source / 原文](https://www.biorxiv.org/content/10.64898/2026.11.03.763980v1)
 
+### TriSCOPE · Genetically anchored AD programs (2026)
+
+Nature Communications · Nov 9 · association
+
+Year type / 年份类型: 论文发表 / Paper publication
+
+[Year source / 年份来源](https://www.nature.com/articles/s41467-026-77651-5)
+
+**Question / 问题**
+
+能否把多变量预测、供体层面统计与遗传证据结合，发现普通差异表达遗漏的 AD 候选？
+
+Can multivariable prediction, donor-level statistics and genetic evidence reveal AD candidates missed by standard differential expression?
+
+**Data / 数据**
+
+6 个 AD 单核 RNA 数据集，约 420 万个细胞核、627 位供体；另结合 AD GWAS 与脑组织 eQTL。
+
+Six AD single-nucleus RNA datasets with about 4.2 million nuclei from 627 donors, plus AD GWAS and brain-tissue eQTL data.
+
+**Method / 方法**
+
+按供体划分的预测、供体感知差异表达、伪时间与条件 GWAS–eQTL 共定位。
+
+Donor-split prediction, donor-aware differential expression, pseudotime and conditional GWAS–eQTL colocalization.
+
+**Finding / 结论**
+
+作者报告 27 个具有强共定位证据、能预测临床 AD 但未显著差异表达的基因–细胞类型组合。
+
+The authors report 27 gene–cell-type pairs with strong colocalization evidence that predict clinical AD without significant differential expression.
+
+**Limitation / 局限**
+
+预测、伪时间和共定位仍是候选证据；共享遗传信号不证明具体基因或表达变化造成 AD，也不是临床诊断模型。
+
+Prediction, pseudotime and colocalization remain candidate evidence; shared genetic signals do not prove that a particular gene or expression change causes AD, and this is not a clinical diagnostic model.
+
+[Primary source / 原文](https://www.nature.com/articles/s41467-026-77651-5)
+
+### Subcellular spatial tau vulnerability in AD (2026)
+
+bioRxiv · Nov 10 · Preprint · association
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://www.biorxiv.org/content/10.64898/2026.11.05.764692v1)
+
+**Question / 问题**
+
+面对相似的斑块相关损伤，为什么不同皮层层次的神经元出现不同程度的 tau 累积？
+
+Why do neurons in different cortical layers accumulate different amounts of tau despite similar plaque-associated injury?
+
+**Data / 数据**
+
+人类死后皮层的亚细胞空间转录组、配准 Aβ / pTau 免疫组化及供体基因型；论文链接公开 Zenodo 资源。
+
+Subcellular spatial transcriptomics, co-registered Aβ/pTau immunohistochemistry and donor genotypes from postmortem human cortex; the paper links public Zenodo resources.
+
+**Method / 方法**
+
+比较神经突与胞体表达、皮层层次和轨迹，并分析 APOE–LRP1 共表达及 APOE ε4 交互。
+
+Compare neurite and soma expression, cortical layers and trajectories, including APOE–LRP1 co-expression and APOE ε4 interactions.
+
+**Finding / 结论**
+
+作者报告第四层神经元的胞体 pTau 与共同应激程序较弱，并提出与 tau 易感性相关的钙信号、运输和溶酶体候选。
+
+The authors report lower somatic pTau and a weaker shared stress program in layer-IV neurons, nominating calcium, transport and lysosomal candidates linked to tau vulnerability.
+
+**Limitation / 局限**
+
+死后横断面中的轨迹、共表达和基因型交互不能确定细胞间信号方向或治疗机制；论文尚未同行评审。
+
+Trajectories, co-expression and genotype interactions in cross-sectional postmortem tissue do not establish signaling direction or a therapeutic mechanism; the paper is not peer reviewed.
+
+[Primary source / 原文](https://www.biorxiv.org/content/10.64898/2026.11.05.764692v1)
+
+### Loki2 · Single-cell pathology foundation model (2026)
+
+bioRxiv · Nov 17 · Preprint · benchmark
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://www.biorxiv.org/content/10.64898/2026.11.14.766416v1)
+
+**Question / 问题**
+
+常规 H&E 中哪些单细胞形态信息可以对应到分子和细胞属性？
+
+Which single-cell morphological information in routine H&E corresponds to molecular and cellular attributes?
+
+**Data / 数据**
+
+UniSeg 汇集约 1,500 万个跨组织细胞，包含分割、谱系标注及实测或推断的转录组特征。
+
+UniSeg aggregates about 15 million pan-tissue cells with segmentation, lineage labels and measured or inferred transcriptomic features.
+
+**Method / 方法**
+
+单细胞图像预训练，结合转录组检索、虚拟蛋白染色、DAPI 形态核查和患者层面任务。
+
+Single-cell image pretraining with transcriptomic retrieval, in-silico protein staining, DAPI morphology checks and patient-level tasks.
+
+**Finding / 结论**
+
+作者报告模型表示与细胞身份、连续核形态和部分可恢复的分子信号相关。
+
+The authors report that representations associate with cell identity, continuous nuclear morphology and selected recoverable molecular signals.
+
+**Limitation / 局限**
+
+部分训练属性由组织学推断而非实测；分子可恢复性和回顾性患者任务不是前瞻临床验证，核查时未找到完整 UniSeg 数据、代码或权重发布。
+
+Some training attributes are inferred from histology rather than measured; molecular recoverability and retrospective patient tasks are not prospective clinical validation, and no complete UniSeg data, code or weight release was located at review.
+
+[Primary source / 原文](https://www.biorxiv.org/content/10.64898/2026.11.14.766416v1)
+
+### Beyond Consensus · Pathology reference standards (2026)
+
+medRxiv · Nov 20 · Preprint · benchmark
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://www.medrxiv.org/content/10.64898/2026.11.18.26368395v1)
+
+**Question / 问题**
+
+更多专家达成更稳定的共识，是否也会得到更具临床相关性的病理标签？
+
+Does a more stable consensus from more experts also produce more clinically relevant pathology labels?
+
+**Data / 数据**
+
+3 个独立肺病理队列：50 例由 27 人评估、95 例由 11 人评估、596 张图像由 12 人评估。
+
+Three independent lung-pathology cohorts: 50 cases rated by 27 experts, 95 by 11 and 596 images by 12.
+
+**Method / 方法**
+
+改变专家小组规模和组成，比较共识稳定性、专家行为聚类及与疾病进展或生存的关联。
+
+Vary panel size and composition, comparing consensus stability, behavior-based expert clusters and associations with progression or survival.
+
+**Finding / 结论**
+
+作者报告大组共识更稳定，但前两个队列中并未改善与临床结局的关联；部分分歧包含可研究的形态信号。
+
+The authors report that larger panels were more stable but did not improve outcome associations in the first two cohorts; some disagreement contained morphology signals worth investigating.
+
+**Limitation / 局限**
+
+结局关联不等于更正确的诊断或更好的患者决策；三个肺病理队列的发现需要独立、任务特异和前瞻验证。
+
+Outcome association does not equal a more correct diagnosis or better patient decisions; findings from three lung-pathology cohorts need independent, task-specific and prospective validation.
+
+[Primary source / 原文](https://www.medrxiv.org/content/10.64898/2026.11.18.26368395v1)
+
+### SciWorkBench (2026)
+
+arXiv · Nov 17 · Preprint · benchmark
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://arxiv.org/abs/2611.22490)
+
+**Question / 问题**
+
+科研代理能否从原始或不完美实验数据走完可辩护的真实分析流程？
+
+Can scientific agents turn raw or imperfect experimental data into defensible end-to-end analyses?
+
+**Data / 数据**
+
+论文包含生物、化学/材料和物理的 98 个任务；评测 13 个模型–执行框架组合。
+
+The paper contains 98 biology, chemistry/materials and physics tasks and evaluates 13 model–harness configurations.
+
+**Method / 方法**
+
+代理在离线 Docker 环境中执行任务，以专家量表评分并分析流程级失败。
+
+Agents execute tasks in offline Docker environments, receive expert-rubric scores and are analyzed for workflow-level failures.
+
+**Finding / 结论**
+
+作者报告最佳平均分 57.38，并发现程序转译、多模态证据整合和科学自我纠正仍是常见弱点。
+
+The authors report a best mean score of 57.38 and recurring weaknesses in procedural translation, multimodal evidence integration and scientific self-correction.
+
+**Limitation / 局限**
+
+模型和执行框架共同决定结果；论文的完整 98 任务未公开，官方仓库目前仅发布 10 个选定任务，且不同校验器版本不能直接合并比较。
+
+Results depend jointly on model and harness; the full 98 tasks are not public, the official repository currently releases only ten selected tasks, and scores from different verifier versions must not be pooled.
+
+[Primary source / 原文](https://arxiv.org/abs/2611.22490)
+
 ## Datasets / 数据集
 
 ### ADNI (2004)
@@ -2758,17 +2958,17 @@ Year type / 年份类型: 图谱论文 / Atlas publication
 
 **Year context / 年份说明**
 
-图谱论文 2024；官方数据页另有 2026 年 6 月的多脑区数据更新。
+图谱论文 2024；官方数据页另有 2026 年 6 月多脑区更新及 11 月 10 脑区处理后 snATAC-seq 更新。
 
-Atlas publication 2024; the official data page also documents a June 2026 multiregion update.
+Atlas publication 2024; the official data page also documents a June 2026 multiregion update and a November processed snATAC-seq update covering ten regions.
 
 [Year source / 年份来源](https://www.nature.com/articles/s41593-024-01774-5)
 
 **Purpose / 用途**
 
-AD 脑细胞、空间位置、病理与供体信息。
+AD 脑细胞、空间位置、病理与供体信息；2026 年 11 月新增 10 个脑区的处理后 snATAC-seq。
 
-AD brain cells, spatial context, pathology and donor information.
+AD brain cells, spatial context, pathology and donor information; processed snATAC-seq from ten regions was added in November 2026.
 
 **Unit / 记录单位**
 
@@ -2778,15 +2978,15 @@ Donors, regions, cells and tissue sections.
 
 **Join / 连接**
 
-donor / region / sample / cell；固定发布版本。
+donor / region / sample / cell；固定发布版本，并区分 RNA 与 ATAC。
 
-Donor/region/sample/cell IDs; pin a release.
+Donor/region/sample/cell IDs; pin a release and distinguish RNA from ATAC.
 
 **Caution / 注意**
 
-公开处理资源与受控原始资源分开；不同脑区和版本不要混作同一实验。
+处理后 RNA/ATAC 可公开下载，个体级原始数据与遗传资源可能受控；不同脑区和版本不要混作同一实验。
 
-Separate public processed and controlled raw resources; distinguish regions and versions.
+Processed RNA/ATAC are openly downloadable, while individual-level raw and genetic resources may be controlled; do not merge regions or releases as one experiment.
 
 [Official data / 官方入口](https://brain-map.org/consortia/sea-ad/our-data)
 
@@ -3487,6 +3687,40 @@ cell_id, feature_name, x/y and image-coordinate transforms.
 Formats vary by platform/version; gene panels, units and segmentation affect interpretation.
 
 [Official data / 官方入口](https://www.10xgenomics.com/datasets)
+
+### SciWorkBench · Public task release (2026)
+
+Docker tasks · TIFF · H5AD · CSV · PDB · mixed
+
+Year type / 年份类型: 公开任务集发布 / Public task release
+
+[Year source / 年份来源](https://github.com/SKYEVAL-AIHub/SciWorkBench)
+
+**Purpose / 用途**
+
+用于检查科研代理能否从实验输入生成可复算产物并给出有证据的结论。
+
+Tests whether scientific agents can turn experimental inputs into reproducible artifacts and evidence-supported conclusions.
+
+**Unit / 记录单位**
+
+10 个公开任务包；每个任务包含输入、说明、环境和独立校验器。
+
+Ten public task bundles, each with inputs, instructions, an environment and a separate verifier.
+
+**Join / 连接**
+
+固定仓库提交、任务 ID、Harbor 版本、代理、模型和校验器版本。
+
+Pin the repository commit, task IDs, Harbor version, agent, model and verifier revision.
+
+**Caution / 注意**
+
+MIT 只覆盖项目代码和文档；第三方实验数据遵循各自许可。公开 10 任务不是论文完整 98 任务，且部分自动评分只覆盖原专家量表的一部分。
+
+MIT covers only project code and documentation; third-party experimental assets retain their own terms. The ten public tasks are not the paper’s full 98, and some automated graders cover only part of the expert rubric.
+
+[Official data / 官方入口](https://github.com/SKYEVAL-AIHub/SciWorkBench)
 
 ## Formats / 格式
 
@@ -4202,6 +4436,70 @@ Python 3.11; examples support CPU/GPU, but minimum hardware is not reported. The
 
 [Official project](https://github.com/sXperfect/RAPTORGraph)
 
+### TriSCOPE (2026) · analysis
+
+Year type / 年份类型: 论文发表 / Paper publication
+
+[Year source / 年份来源](https://www.nature.com/articles/s41467-026-77651-5)
+
+**Input / 输入**
+
+AD 单核 RNA 矩阵、供体元数据；共定位还需 GWAS 与 eQTL。
+
+AD single-nucleus RNA matrices and donor metadata; colocalization also requires GWAS and eQTL data.
+
+**Output / 产出**
+
+供体感知差异表达、预测特征、伪时间汇总与共定位结果。
+
+Donor-aware differential expression, predictive features, pseudotime summaries and colocalization results.
+
+**Availability / 开放范围**
+
+MIT 代码和合成演示公开；主要人类队列仍按各原始资源的开放或受控条款访问。
+
+MIT code and a synthetic demo are public; the main human cohorts retain their original open or controlled-access terms.
+
+**Boundary / 边界**
+
+固定为 Python 3.9.21 / R 4.4.2 并手动配置路径；未报告可复现的最低硬件。代码公开不等于数据可访问，也不把共定位变成因果验证。
+
+Pin Python 3.9.21/R 4.4.2 and configure paths manually; no reproducible minimum hardware is reported. Public code does not imply data access or turn colocalization into causal validation.
+
+[Official project](https://github.com/AdiVM/TriSCOPE_RNASeq_Alzheimers_Analysis)
+
+### SciWorkBench (2026) · benchmark
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://arxiv.org/abs/2611.22490)
+
+**Input / 输入**
+
+10 个公开任务包、代理与模型配置及服务商凭据。
+
+Ten public task bundles, agent/model configuration and provider credentials.
+
+**Output / 产出**
+
+代理产物、校验器分数与执行记录。
+
+Agent artifacts, verifier scores and run records.
+
+**Availability / 开放范围**
+
+MIT 覆盖项目代码和文档；第三方实验资产保留各自条款；当前公开的是 10 个任务而非论文完整 98 个。
+
+MIT covers project code and documentation; third-party experimental assets retain their own terms; the current release contains ten tasks, not the paper’s full 98.
+
+**Boundary / 边界**
+
+需要 Docker、uv 和模型 API；未报告最低 CPU、内存或磁盘。固定任务与校验器版本；自动评分仅覆盖部分科学质量。
+
+Requires Docker, uv and model APIs; minimum CPU, RAM and disk are not reported. Pin task and verifier revisions; automated grading covers only part of scientific quality.
+
+[Official project](https://github.com/SKYEVAL-AIHub/SciWorkBench)
+
 ### Scanpy + AnnData (2018) · analysis
 
 Year type / 年份类型: Scanpy 论文 / Scanpy publication
@@ -4623,6 +4921,18 @@ Status: estimate · GPU: 0 (API) · RAM: 16–64 GB · Storage: 10–500 GB
 The model runs remotely; local tools still need CPU/storage. Tasks may require more resources; budget API calls.
 
 [Source](https://github.com/snap-stanford/Biomni)
+
+### SciWorkBench 公开 10 任务 / SciWorkBench public ten-task release
+
+Status: reported · GPU: 0 (API) · RAM: — · Storage: —
+
+**Conditions / 条件**
+
+公开说明需要 Docker、uv 和模型服务商凭据；未报告最低 CPU、内存或磁盘。任务差异很大，先运行一个任务并固定校验器版本。
+
+Public instructions require Docker, uv and model-provider credentials; minimum CPU, RAM and disk are not reported. Tasks vary widely, so start with one and pin the verifier revision.
+
+[Source](https://github.com/SKYEVAL-AIHub/SciWorkBench)
 
 ### ScienceBuddy RSI 复现实验 / ScienceBuddy RSI reproduction
 
