@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-07 — Frontier review
+
+- Reviewed primary-source developments posted after the 2026-11-22 snapshot; added five research entries, two public software/model resources and one benchmark collection.
+- Added CellGemma’s December 1 technical report and Apache-2.0 E4B release. Recorded the authors’ 32-setting benchmark results and thyroid-cancer cell-line/CAR-T experiments while separating limited experimental support from patient efficacy, safety or clinical validation; added the reported ~18 GB bfloat16 inference requirement and unbenchmarked 4-bit caveat.
+- Added the peer-reviewed STEP spatial multi-omics framework and Apache-2.0 code. Recorded its 20 public source datasets and H5AD/TIFF workflow while marking reconstructed locations and modalities as predictions rather than measurements and noting that no reproducible minimum hardware was reported.
+- Added ConTexture and its 35-task, seven-platform CoAxBench results; distinguished checker-defined task success and retrospective hypothesis testing from independent discovery or causality, and recorded that no downloadable code/benchmark license was located at review.
+- Added stain-robust AD/CTE classification across 1,607 slides from 602 donors; retained the author-reported macro-AUROCs while noting pooled cross-validation, institutional data access and the absence of independent prospective validation or currently released code.
+- Added CARD perturbation dynamics while explicitly separating the method’s “causal representation” label from identified regulatory mechanisms or observed continuous single-cell trajectories; no public code or reproducible minimum compute was located.
+- Updated GTEx to v11 and the December lncRNA-QTL resource paper, preserving open processed/API access versus controlled raw sequence, full donor attributes and individual genotypes. Added `benchmarks.bio` as a changing agent-evaluation collection with model, harness, version and coverage comparability warnings.
+- Regenerated `CATALOG.md`, `allinone.md` and `dist/catalog.json`; passed repository checks with 69 research items, 25 datasets, 30 tools, eight collections and eight routes.
+
 ## 2026-11-22 — Frontier review
 
 - Reviewed primary-source developments posted after the 2026-11-07 snapshot; added five research entries, one public task-dataset entry and two code/tool resources.

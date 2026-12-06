@@ -1,6 +1,6 @@
 # AI Health & Science Atlas / 生物医学 AI 研究地图
 
-Verified snapshot / 核查快照：2026-11-22
+Verified snapshot / 核查快照：2026-12-07
 
 Public primary sources only. Not a systematic review or medical advice. / 仅整理公开原始来源；非系统综述或医疗建议。
 
@@ -38,7 +38,7 @@ Few donors, postmortem snapshots, treatment/age/batch confounding.
 
 Triangulate genetic, spatial and intervention evidence; validate in human-derived cells and multiple donors.
 
-Studies: Single-cell AD atlas · Mathys (2019); Multiregion AD atlas · Mathys (2024); BEYOND · Cellular communities (2024); PICALM · Microglial mechanism (2025); PHGDH · Non-enzymatic AD mechanism (2025); PASCode (2026); GAGE-seq / Hicformer (2026); Spatial proximity to AD pathology (2026); ADVISE · Context-specific AD progression (2026); SpaceDX · Spatial differential expression (2026); TriSCOPE · Genetically anchored AD programs (2026); Subcellular spatial tau vulnerability in AD (2026); Prospective uncertainty-aware SPMS classification (2026); Rheumatoid arthritis synovial atlas (2023); Spatial diabetic kidney atlas (2026)
+Studies: Single-cell AD atlas · Mathys (2019); Multiregion AD atlas · Mathys (2024); BEYOND · Cellular communities (2024); PICALM · Microglial mechanism (2025); PHGDH · Non-enzymatic AD mechanism (2025); PASCode (2026); GAGE-seq / Hicformer (2026); Spatial proximity to AD pathology (2026); ADVISE · Context-specific AD progression (2026); SpaceDX · Spatial differential expression (2026); TriSCOPE · Genetically anchored AD programs (2026); Subcellular spatial tau vulnerability in AD (2026); Stain-robust AD and CTE pathology classification (2026); Prospective uncertainty-aware SPMS classification (2026); Rheumatoid arthritis synovial atlas (2023); Spatial diabetic kidney atlas (2026)
 
 ### 02 预测干预后的细胞变化 / Predict cellular responses to interventions
 
@@ -72,7 +72,7 @@ Many interventions, limited conditions, combinatorial explosion; metrics can rew
 
 Establish mean/linear/additive baselines before larger models; independently hold out donors, targets or cell types.
 
-Studies: Combinatorial Perturb-seq · Norman (2019); Genome-scale Perturb-seq · Replogle (2022); scGen (2019); CPA (2023); GEARS (2023); State (2026); Do foundation models beat simple baselines? (2025); Calibrated perturbation benchmarking (2026); PertEval-scFM (2025)
+Studies: Combinatorial Perturb-seq · Norman (2019); Genome-scale Perturb-seq · Replogle (2022); scGen (2019); CPA (2023); GEARS (2023); State (2026); CellGemma (2026); CARD · Continuous perturbation dynamics (2026); Do foundation models beat simple baselines? (2025); Calibrated perturbation benchmarking (2026); PertEval-scFM (2025)
 
 ### 03 推断因果与选择下一个实验 / Infer causality and choose the next experiment
 
@@ -106,7 +106,7 @@ Unobserved confounding, feedback, imperfect interventions and incomplete ground-
 
 State causal assumptions; validate on held-out interventions, quantify uncertainty and measure experimental utility.
 
-Studies: CellOracle (2023); scPRINT (2025); RAPTORGraph (2026); CausalBench (2025); Causal active learning (2023); CRISPR activation / inhibition in T cells (2022)
+Studies: CellOracle (2023); scPRINT (2025); RAPTORGraph (2026); CARD · Continuous perturbation dynamics (2026); CausalBench (2025); Causal active learning (2023); CRISPR activation / inhibition in T cells (2022)
 
 ### 04 把细胞放回组织空间 / Put cells back into tissue context
 
@@ -140,7 +140,7 @@ Molecule misassignment, varying resolution, spatial autocorrelation and batches.
 
 Model measurement error explicitly; test communication hypotheses using blocking or co-culture experiments.
 
-Studies: Nicheformer (2025); ResolVI (2026); Technical biases in imaging spatial transcriptomics (2026); Spatial proximity to AD pathology (2026); SpaceDX · Spatial differential expression (2026); Spatial diabetic kidney atlas (2026); SPARK (2026)
+Studies: Nicheformer (2025); ResolVI (2026); STEP · Whole-tissue spatial multi-omics (2026); ConTexture · Self-evolving spatial-omics agent (2026); Technical biases in imaging spatial transcriptomics (2026); Spatial proximity to AD pathology (2026); SpaceDX · Spatial differential expression (2026); Spatial diabetic kidney atlas (2026); SPARK (2026)
 
 ### 05 从 DNA 变异走到功能机制 / Move from DNA variants to function
 
@@ -242,7 +242,7 @@ Large-file I/O, site bias, weak labels and unstable explanations.
 
 Hold out patients/sites, test interpretable features and connect spatial or molecular validation.
 
-Studies: UNI (2024); CONCH (2024); CellBridge (2026); Loki2 · Single-cell pathology foundation model (2026); Beyond Consensus · Pathology reference standards (2026); SPARK (2026)
+Studies: UNI (2024); CONCH (2024); CellBridge (2026); Loki2 · Single-cell pathology foundation model (2026); Beyond Consensus · Pathology reference standards (2026); Stain-robust AD and CTE pathology classification (2026); SPARK (2026)
 
 ### 08 让科研助手可执行、可审计 / Make scientific assistants executable and auditable
 
@@ -276,7 +276,7 @@ Unsupported citations, silent code errors, verifier bias and sensitive data.
 
 Preserve execution traces and versions; validate tasks and actions; scope permissions and sandbox code.
 
-Studies: Biomni (2026); CellVoyager (2026); BioMedAgent (2026); Paper2Agent (2026); ScienceBuddy (2026); SciWorkBench (2026); SMART · Agentic discovery transfer (2026); GENOAR · Omnicell navigation (2026); Real PMIDs, Wrong Papers (2026)
+Studies: Biomni (2026); CellVoyager (2026); BioMedAgent (2026); Paper2Agent (2026); ScienceBuddy (2026); SciWorkBench (2026); ConTexture · Self-evolving spatial-omics agent (2026); SMART · Agentic discovery transfer (2026); GENOAR · Omnicell navigation (2026); Real PMIDs, Wrong Papers (2026)
 
 ## Papers / 论文
 
@@ -2840,6 +2840,206 @@ Results depend jointly on model and harness; the full 98 tasks are not public, t
 
 [Primary source / 原文](https://arxiv.org/abs/2611.22490)
 
+### CellGemma (2026)
+
+Technical report · Dec 1 · Preprint · experiment
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)
+
+**Question / 问题**
+
+能否跨药物、基因、细胞因子和临床处理预测细胞转录响应，并把预测用于选择实验？
+
+Can one model predict transcriptional responses across drugs, genes, cytokines and clinical treatments and use them to prioritize experiments?
+
+**Data / 数据**
+
+预训练使用超过 5.64 亿个单细胞表达谱；在 10 个扰动数据集、15,905 种干预、235 个细胞系和 20 个组织谱系上适配。
+
+Pretraining uses more than 564 million single-cell profiles; adaptation spans ten perturbation datasets, 15,905 interventions, 235 cell lines and 20 tissue lineages.
+
+**Method / 方法**
+
+基因原生 token 的 E4B 自回归模型预测相对均值基线的残余差异基因，再由数据集特异解码器还原连续表达变化。
+
+An E4B autoregressive model with gene-native tokens predicts residual differential genes beyond a mean baseline, followed by dataset-specific decoders for continuous expression changes.
+
+**Finding / 结论**
+
+作者报告在 32 个留出设置中恢复 49% 的可达生物信号，均值基线为 33%；虚拟筛选后，部分候选药物在甲状腺癌细胞系中提高 GPNMB，并增强 GPNMB CAR T 杀伤。
+
+The authors report recovery of 49% of achievable biological signal across 32 held-out settings versus 33% for a mean baseline; after virtual screening, selected compounds increased GPNMB in thyroid-cancer cell lines and enhanced GPNMB CAR-T killing in some conditions.
+
+**Limitation / 局限**
+
+这是技术报告和有限细胞系实验，不是患者试验；一个细胞系仍耐受，肿瘤选择性和临床安全性未验证。数据集特异解码器也限制直接迁移。
+
+This is a technical report with limited cell-line experiments, not a patient trial; one line remained resistant, and tumor selectivity and clinical safety are untested. Dataset-specific decoders also constrain direct transfer.
+
+[Primary source / 原文](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)
+
+### STEP · Whole-tissue spatial multi-omics (2026)
+
+Nature Genetics · Dec 2 · benchmark
+
+Year type / 年份类型: 论文发表 / Paper publication
+
+[Year source / 年份来源](https://www.nature.com/articles/s41588-026-02846-x)
+
+**Question / 问题**
+
+如何把组织学、空间转录组和单细胞/多组学参考整合成全切片、单细胞分辨率的空间图谱？
+
+How can histology, spatial transcriptomics and single-cell or multi-omics references be integrated into whole-section maps at single-cell resolution?
+
+**Data / 数据**
+
+20 类公开数据来源，覆盖 Visium、Xenium、MERFISH、osmFISH、Stereo-seq、CITE-seq、IMC、单细胞和单核参考。
+
+Twenty public data sources spanning Visium, Xenium, MERFISH, osmFISH, Stereo-seq, CITE-seq, IMC and single-cell or single-nucleus references.
+
+**Method / 方法**
+
+概率推断与深度学习结合，用于细胞识别、未测区域扩散、缺失组学层补全及多切片三维整合。
+
+Combines probabilistic inference and deep learning for cell identification, diffusion into unmeasured areas, missing-modality completion and multi-section 3D integration.
+
+**Finding / 结论**
+
+作者报告跨多种空间平台的验证，并展示 Xenium–CITE-seq–IMC 三模态映射和六张低分辨率切片的四模态脑图谱重建。
+
+The authors report validation across multiple spatial platforms, including Xenium–CITE-seq–IMC tri-modal mapping and a four-modal brain atlas reconstructed from six low-resolution sections.
+
+**Limitation / 局限**
+
+未测位置、基因或蛋白的输出仍是模型推断，不是直接测量；跨公开数据的回顾性验证不等于临床适用性，输入分割和参考数据偏差会传播。
+
+Outputs for unmeasured locations, genes or proteins remain model inferences, not direct measurements; retrospective public-data validation is not clinical validation, and segmentation or reference-data bias can propagate.
+
+[Primary source / 原文](https://www.nature.com/articles/s41588-026-02846-x)
+
+### ConTexture · Self-evolving spatial-omics agent (2026)
+
+bioRxiv · Nov 30 · Preprint · benchmark
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://www.biorxiv.org/content/10.64898/2026.11.28.769826v1)
+
+**Question / 问题**
+
+科研代理能否为训练截止后出现的新空间多组学技术组合流程、安装工具并完成可核查分析？
+
+Can a scientific agent compose workflows, install tools and complete checkable analyses for spatial multi-omics assays introduced after its training cutoff?
+
+**Data / 数据**
+
+CoAxBench 含 7 种平台的 35 个任务；另在 Slide-GoTags 和 Patho-DBiT 数据上复现分析并提出假设。
+
+CoAxBench contains 35 tasks across seven platforms; additional studies reproduce analyses and propose hypotheses on Slide-GoTags and Patho-DBiT data.
+
+**Method / 方法**
+
+通过技能演化合成可复用步骤，并在隔离环境中扩展生物信息工具。
+
+Synthesizes reusable procedures through skill evolution and expands bioinformatics tools in an isolated environment.
+
+**Finding / 结论**
+
+作者报告完整检查通过率 81.0%，次优系统为 68.6%；在既有数据上生成并检验了空间与细胞状态假设。
+
+The authors report an 81.0% all-check pass rate versus 68.6% for the runner-up and generated and tested spatial and cell-state hypotheses on existing data.
+
+**Limitation / 局限**
+
+基准成功率依赖检查器、模型和工具环境；既有数据上的自动假设检验不是独立发现或因果验证。核查时未找到可公开下载的 ConTexture/CoAxBench 代码与许可。
+
+Benchmark success depends on checkers, models and tool environments; automated hypothesis tests on existing data are not independent discovery or causal validation. No downloadable ConTexture/CoAxBench code and license were located at review.
+
+[Primary source / 原文](https://www.biorxiv.org/content/10.64898/2026.11.28.769826v1)
+
+### Stain-robust AD and CTE pathology classification (2026)
+
+medRxiv · Nov 24 · Preprint · benchmark
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://www.medrxiv.org/content/10.64898/2026.11.22.26368692v1)
+
+**Question / 问题**
+
+缺少关键染色时，多染色病理模型能否仍区分 AD、CTE 及其共病？
+
+Can a multi-stain pathology model distinguish AD, CTE and comorbidity when a defining stain is missing?
+
+**Data / 数据**
+
+UNITE、FHS 和 Boston University ADRC 的 602 位供体、1,607 张背外侧额叶全切片，包含 AT8、Aβ 与 LHE 染色。
+
+1,607 dorsolateral-frontal-cortex whole slides from 602 donors in UNITE, FHS and Boston University ADRC, using AT8, Aβ and LHE stains.
+
+**Method / 方法**
+
+共享/特异表示、跨染色知识蒸馏、随机模态遮盖和五折病例级交叉验证。
+
+Shared-specific representations, cross-stain knowledge distillation, random modality masking and five-fold case-level cross-validation.
+
+**Finding / 结论**
+
+作者报告三个染色组的宏平均 AUROC 为 0.899、0.904 和 0.898，遮盖定义性染色后仍保留判别信息。
+
+The authors report macro-averaged AUROCs of 0.899, 0.904 and 0.898 across three stain groups, retaining discriminative information after masking the defining stain.
+
+**Limitation / 局限**
+
+队列在交叉验证中合并，尚无独立外部或前瞻验证；病理分期关联不等于诊断正确性或患者获益。数据需机构审批，代码和权重仅承诺在论文接收后发布。
+
+Cohorts are pooled within cross-validation, with no independent external or prospective validation; association with pathology stage is not diagnostic correctness or patient benefit. Data require institutional approval, and code and weights are only promised after acceptance.
+
+[Primary source / 原文](https://www.medrxiv.org/content/10.64898/2026.11.22.26368692v1)
+
+### CARD · Continuous perturbation dynamics (2026)
+
+bioRxiv · Nov 30 · Preprint · benchmark
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://www.biorxiv.org/content/10.64898/2026.11.26.769387v1)
+
+**Question / 问题**
+
+能否同时建模扰动前状态、局部调控背景与连续响应轨迹，以预测未见干预？
+
+Can initial state, local regulatory context and continuous response trajectories be modeled jointly to predict unseen interventions?
+
+**Data / 数据**
+
+5 个公开单细胞扰动数据集，覆盖单基因、双基因、未见干预及以靶基因代理的药物响应任务。
+
+Five public single-cell perturbation datasets spanning single-gene, dual-gene, unseen-intervention and target-gene-proxy drug-response tasks.
+
+**Method / 方法**
+
+局部调控表示与 rectified-flow 生成模型结合，从未处理状态生成扰动后分布。
+
+Combines local regulatory representations with rectified-flow generation from untreated to perturbed distributions.
+
+**Finding / 结论**
+
+作者报告在五个数据集上优于所比较方法，并减少细胞周期系统偏差对扰动特异响应的影响。
+
+The authors report improvements over compared methods on five datasets and reduced influence of cell-cycle systematic variation on perturbation-specific responses.
+
+**Limitation / 局限**
+
+“因果表示”名称不等于调控边或连续轨迹已被识别；多数终点单细胞数据没有同一细胞的真实时间轨迹。核查时未找到公开代码或可复现最低算力。
+
+The label “causal representation” does not establish identified regulatory edges or continuous trajectories; most endpoint single-cell data do not track the same cell over time. No public code or reproducible minimum compute was located at review.
+
+[Primary source / 原文](https://www.biorxiv.org/content/10.64898/2026.11.26.769387v1)
+
 ## Datasets / 数据集
 
 ### ADNI (2004)
@@ -3404,37 +3604,43 @@ Dependency scores are not clinical drug effects; version, tissue origin and cult
 
 [Official data / 官方入口](https://depmap.org/portal/)
 
-### GTEx (2010)
+### GTEx · v11 (2026)
 
-GCT · TSV · BED · mixed
+GCT · TSV · BED · API · mixed
 
-Year type / 年份类型: 项目启动 / Project launch
+Year type / 年份类型: v11 数据与 lncRNA QTL 更新 / v11 data and lncRNA QTL update
 
-[Year source / 年份来源](https://www.nimh.nih.gov/news/science-updates/2010/nih-launches-genotype-tissue-expression-project)
+**Year context / 年份说明**
+
+v11 用 GENCODE v47 重新定量成人 GTEx，并扩展 lncRNA eQTL/sQTL；原始序列和完整供体信息仍受控。
+
+v11 requantifies adult GTEx with GENCODE v47 and expands lncRNA eQTL/sQTL maps; raw sequence and full donor information remain controlled.
+
+[Year source / 年份来源](https://www.biorxiv.org/content/10.64898/2026.11.29.770051v1)
 
 **Purpose / 用途**
 
-连接不同组织的表达和遗传变异。
+连接不同组织的表达和遗传变异；v11 用 GENCODE v47 扩展 lncRNA 表达和 QTL 图谱。
 
-Connect gene expression and genetic variation across tissues.
+Connect gene expression and genetic variation across tissues; v11 expands lncRNA expression and QTL maps using GENCODE v47.
 
 **Unit / 记录单位**
 
-供体、组织样本、基因与 eQTL 关系。
+供体、组织样本、基因、剪接事件与 eQTL/sQTL 关系。
 
-Donors, tissue samples, genes and eQTL relationships.
+Donors, tissue samples, genes, splicing events and eQTL/sQTL relationships.
 
 **Join / 连接**
 
-donor / sample、gene、variant、genome build。
+dataset release、donor / sample、GENCODE versioned gene ID、variant、genome build。
 
-Donor/sample, gene, variant and genome build.
+Dataset release, donor/sample, versioned GENCODE gene ID, variant and genome build.
 
 **Caution / 注意**
 
-个体基因型受控；bulk 信号混合多种细胞，eQTL 不直接证明病因。
+公开处理后表达与 QTL 可下载/API 查询；原始序列、完整供体属性和个体基因型受控。bulk 信号混合细胞，QTL 共定位只提供候选证据。
 
-Individual genotypes are controlled; bulk signals mix cells, and eQTLs do not directly prove disease causation.
+Processed expression and QTL data are available by download/API; raw sequence, full donor attributes and individual genotypes are controlled. Bulk signals mix cells, and QTL colocalization provides candidate evidence only.
 
 [Official data / 官方入口](https://gtexportal.org/home/datasets)
 
@@ -4500,6 +4706,70 @@ Requires Docker, uv and model APIs; minimum CPU, RAM and disk are not reported. 
 
 [Official project](https://github.com/SKYEVAL-AIHub/SciWorkBench)
 
+### CellGemma (2026) · model
+
+Year type / 年份类型: 预印本 / Preprint
+
+[Year source / 年份来源](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)
+
+**Input / 输入**
+
+基线表达排序、药物/基因/细胞因子/临床处理描述，以及数据集均值响应。
+
+Ranked baseline expression, a drug/gene/cytokine/clinical-treatment description and the dataset mean response.
+
+**Output / 产出**
+
+相对均值的残余差异基因排序；配套解码器输出连续表达与 log-fold change。
+
+A ranked residual differential-gene list beyond the mean; bundled decoders output continuous expression and log-fold change.
+
+**Availability / 开放范围**
+
+模型权重、13 个解码器和文档以 Apache-2.0 发布；输入训练数据仍遵循各原始数据条款。
+
+Model weights, 13 decoders and documentation are released under Apache-2.0; source training data retain their original terms.
+
+**Boundary / 边界**
+
+研究用途，不能用于诊断或患者决策。bfloat16 约需 18 GB 显存；4-bit 可用于 16 GB 演示，但精度尚未正式评测。
+
+For research, not diagnosis or patient decisions. bfloat16 uses about 18 GB VRAM; 4-bit can support 16 GB demos, but accuracy has not been formally benchmarked.
+
+[Official project](https://huggingface.co/google/cellgemma-e4b)
+
+### STEP (2026) · analysis
+
+Year type / 年份类型: 论文发表 / Paper publication
+
+[Year source / 年份来源](https://www.nature.com/articles/s41588-026-02846-x)
+
+**Input / 输入**
+
+H&E TIFF、分割/前景文件、空间 H5AD 与单细胞或多组学参考。
+
+H&E TIFF, segmentation/foreground files, spatial H5AD and single-cell or multi-omics references.
+
+**Output / 产出**
+
+细胞标签、全切片预测 H5AD、基因–形态关系、模型权重及二维/三维空间图谱。
+
+Cell labels, whole-section predicted H5AD, gene–morphology relationships, model weights and 2D/3D spatial maps.
+
+**Availability / 开放范围**
+
+代码为 Apache-2.0；论文使用的 20 类公开数据仍各自保留许可和访问条款。
+
+Code is Apache-2.0; the 20 public data sources used in the paper retain separate licenses and access terms.
+
+**Boundary / 边界**
+
+Python 3.10、PyTorch/torch-sparse；可选设备参数但未报告可复现最低硬件。未测区域与模态是预测值，须保留 measured/imputed 标记。
+
+Python 3.10 with PyTorch/torch-sparse; device selection is supported but no reproducible minimum hardware is reported. Unmeasured regions and modalities are predictions and need measured/imputed labels.
+
+[Official project](https://github.com/childishHU/STEP)
+
 ### Scanpy + AnnData (2018) · analysis
 
 Year type / 年份类型: Scanpy 论文 / Scanpy publication
@@ -4922,6 +5192,18 @@ The model runs remotely; local tools still need CPU/storage. Tasks may require m
 
 [Source](https://github.com/snap-stanford/Biomni)
 
+### CellGemma E4B 推理 / CellGemma E4B inference
+
+Status: reported · GPU: 1 × 24 GB+ · RAM: — · Storage: —
+
+**Conditions / 条件**
+
+官方文档报告 bfloat16 运行约需 18 GB 显存；16 GB GPU 可用 4-bit 演示，但量化精度尚未正式评测。表达解码器是数据集特异的。
+
+Official documentation reports about 18 GB VRAM for bfloat16; a 16 GB GPU can run a 4-bit demo, but quantized accuracy has not been formally benchmarked. Expression decoders are dataset-specific.
+
+[Source](https://gemma.ai/models/cellgemma/inference/)
+
 ### SciWorkBench 公开 10 任务 / SciWorkBench public ten-task release
 
 Status: reported · GPU: 0 (API) · RAM: — · Storage: —
@@ -5057,6 +5339,26 @@ Coverage: tools catalog
 可按任务查工具；工具收录并不代表最佳性能。
 
 Find tools by task; inclusion is not proof of superior performance.
+
+### [benchmarks.bio (2026)](https://benchmarks.bio/)
+
+Year type / 年份类型: 目录核查 / Catalog reviewed
+
+**Year context / 年份说明**
+
+持续更新的评测集合；2026 为本目录核查年，不代表所有子基准同年发布。
+
+A changing benchmark suite; 2026 is this catalog review year, not a shared release year for every component.
+
+[Year source / 年份来源](https://benchmarks.bio/)
+
+Coverage: agent benchmarks + leaderboards
+
+**Purpose / 用途**
+
+生物科研代理的单细胞、空间组学、神经科学及其他可验证任务导航；比较时必须固定模型、执行框架、评测版本和覆盖率。
+
+Navigation across verifiable single-cell, spatial-omics, neuroscience and other biology-agent tasks; comparisons must pin the model, harness, evaluation revision and coverage.
 
 ## Future directions / 未来方向
 

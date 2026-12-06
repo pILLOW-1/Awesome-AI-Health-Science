@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-07",
   "research": [
     {
       "id": "mathys19",
@@ -2432,6 +2432,196 @@
         "zh": "预印本",
         "en": "Preprint"
       }
+    },
+    {
+      "id": "cellgemma26",
+      "name": "CellGemma",
+      "year": 2026,
+      "domain": "perturb",
+      "evidence": "experiment",
+      "venue": "Technical report · Dec 1 · Preprint",
+      "link": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "plain": {
+        "zh": "能否跨药物、基因、细胞因子和临床处理预测细胞转录响应，并把预测用于选择实验？",
+        "en": "Can one model predict transcriptional responses across drugs, genes, cytokines and clinical treatments and use them to prioritize experiments?"
+      },
+      "data": {
+        "zh": "预训练使用超过 5.64 亿个单细胞表达谱；在 10 个扰动数据集、15,905 种干预、235 个细胞系和 20 个组织谱系上适配。",
+        "en": "Pretraining uses more than 564 million single-cell profiles; adaptation spans ten perturbation datasets, 15,905 interventions, 235 cell lines and 20 tissue lineages."
+      },
+      "method": {
+        "zh": "基因原生 token 的 E4B 自回归模型预测相对均值基线的残余差异基因，再由数据集特异解码器还原连续表达变化。",
+        "en": "An E4B autoregressive model with gene-native tokens predicts residual differential genes beyond a mean baseline, followed by dataset-specific decoders for continuous expression changes."
+      },
+      "result": {
+        "zh": "作者报告在 32 个留出设置中恢复 49% 的可达生物信号，均值基线为 33%；虚拟筛选后，部分候选药物在甲状腺癌细胞系中提高 GPNMB，并增强 GPNMB CAR T 杀伤。",
+        "en": "The authors report recovery of 49% of achievable biological signal across 32 held-out settings versus 33% for a mean baseline; after virtual screening, selected compounds increased GPNMB in thyroid-cancer cell lines and enhanced GPNMB CAR-T killing in some conditions."
+      },
+      "limit": {
+        "zh": "这是技术报告和有限细胞系实验，不是患者试验；一个细胞系仍耐受，肿瘤选择性和临床安全性未验证。数据集特异解码器也限制直接迁移。",
+        "en": "This is a technical report with limited cell-line experiments, not a patient trial; one line remained resistant, and tumor selectivity and clinical safety are untested. Dataset-specific decoders also constrain direct transfer."
+      },
+      "yearKind": {
+        "zh": "预印本",
+        "en": "Preprint"
+      },
+      "yearSource": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "yearNote": {
+        "zh": "预印本",
+        "en": "Preprint"
+      }
+    },
+    {
+      "id": "step26",
+      "name": "STEP · Whole-tissue spatial multi-omics",
+      "year": 2026,
+      "domain": "spatial",
+      "evidence": "benchmark",
+      "venue": "Nature Genetics · Dec 2",
+      "link": "https://www.nature.com/articles/s41588-026-02846-x",
+      "plain": {
+        "zh": "如何把组织学、空间转录组和单细胞/多组学参考整合成全切片、单细胞分辨率的空间图谱？",
+        "en": "How can histology, spatial transcriptomics and single-cell or multi-omics references be integrated into whole-section maps at single-cell resolution?"
+      },
+      "data": {
+        "zh": "20 类公开数据来源，覆盖 Visium、Xenium、MERFISH、osmFISH、Stereo-seq、CITE-seq、IMC、单细胞和单核参考。",
+        "en": "Twenty public data sources spanning Visium, Xenium, MERFISH, osmFISH, Stereo-seq, CITE-seq, IMC and single-cell or single-nucleus references."
+      },
+      "method": {
+        "zh": "概率推断与深度学习结合，用于细胞识别、未测区域扩散、缺失组学层补全及多切片三维整合。",
+        "en": "Combines probabilistic inference and deep learning for cell identification, diffusion into unmeasured areas, missing-modality completion and multi-section 3D integration."
+      },
+      "result": {
+        "zh": "作者报告跨多种空间平台的验证，并展示 Xenium–CITE-seq–IMC 三模态映射和六张低分辨率切片的四模态脑图谱重建。",
+        "en": "The authors report validation across multiple spatial platforms, including Xenium–CITE-seq–IMC tri-modal mapping and a four-modal brain atlas reconstructed from six low-resolution sections."
+      },
+      "limit": {
+        "zh": "未测位置、基因或蛋白的输出仍是模型推断，不是直接测量；跨公开数据的回顾性验证不等于临床适用性，输入分割和参考数据偏差会传播。",
+        "en": "Outputs for unmeasured locations, genes or proteins remain model inferences, not direct measurements; retrospective public-data validation is not clinical validation, and segmentation or reference-data bias can propagate."
+      },
+      "yearKind": {
+        "zh": "论文发表",
+        "en": "Paper publication"
+      },
+      "yearSource": "https://www.nature.com/articles/s41588-026-02846-x",
+      "yearNote": {
+        "zh": "论文发表",
+        "en": "Paper publication"
+      }
+    },
+    {
+      "id": "contexture26",
+      "name": "ConTexture · Self-evolving spatial-omics agent",
+      "year": 2026,
+      "domain": "agent",
+      "evidence": "benchmark",
+      "venue": "bioRxiv · Nov 30 · Preprint",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826v1",
+      "plain": {
+        "zh": "科研代理能否为训练截止后出现的新空间多组学技术组合流程、安装工具并完成可核查分析？",
+        "en": "Can a scientific agent compose workflows, install tools and complete checkable analyses for spatial multi-omics assays introduced after its training cutoff?"
+      },
+      "data": {
+        "zh": "CoAxBench 含 7 种平台的 35 个任务；另在 Slide-GoTags 和 Patho-DBiT 数据上复现分析并提出假设。",
+        "en": "CoAxBench contains 35 tasks across seven platforms; additional studies reproduce analyses and propose hypotheses on Slide-GoTags and Patho-DBiT data."
+      },
+      "method": {
+        "zh": "通过技能演化合成可复用步骤，并在隔离环境中扩展生物信息工具。",
+        "en": "Synthesizes reusable procedures through skill evolution and expands bioinformatics tools in an isolated environment."
+      },
+      "result": {
+        "zh": "作者报告完整检查通过率 81.0%，次优系统为 68.6%；在既有数据上生成并检验了空间与细胞状态假设。",
+        "en": "The authors report an 81.0% all-check pass rate versus 68.6% for the runner-up and generated and tested spatial and cell-state hypotheses on existing data."
+      },
+      "limit": {
+        "zh": "基准成功率依赖检查器、模型和工具环境；既有数据上的自动假设检验不是独立发现或因果验证。核查时未找到可公开下载的 ConTexture/CoAxBench 代码与许可。",
+        "en": "Benchmark success depends on checkers, models and tool environments; automated hypothesis tests on existing data are not independent discovery or causal validation. No downloadable ConTexture/CoAxBench code and license were located at review."
+      },
+      "yearKind": {
+        "zh": "预印本",
+        "en": "Preprint"
+      },
+      "yearSource": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826v1",
+      "yearNote": {
+        "zh": "预印本",
+        "en": "Preprint"
+      }
+    },
+    {
+      "id": "stainrobust26",
+      "name": "Stain-robust AD and CTE pathology classification",
+      "year": 2026,
+      "domain": "pathology",
+      "evidence": "benchmark",
+      "venue": "medRxiv · Nov 24 · Preprint",
+      "link": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368692v1",
+      "plain": {
+        "zh": "缺少关键染色时，多染色病理模型能否仍区分 AD、CTE 及其共病？",
+        "en": "Can a multi-stain pathology model distinguish AD, CTE and comorbidity when a defining stain is missing?"
+      },
+      "data": {
+        "zh": "UNITE、FHS 和 Boston University ADRC 的 602 位供体、1,607 张背外侧额叶全切片，包含 AT8、Aβ 与 LHE 染色。",
+        "en": "1,607 dorsolateral-frontal-cortex whole slides from 602 donors in UNITE, FHS and Boston University ADRC, using AT8, Aβ and LHE stains."
+      },
+      "method": {
+        "zh": "共享/特异表示、跨染色知识蒸馏、随机模态遮盖和五折病例级交叉验证。",
+        "en": "Shared-specific representations, cross-stain knowledge distillation, random modality masking and five-fold case-level cross-validation."
+      },
+      "result": {
+        "zh": "作者报告三个染色组的宏平均 AUROC 为 0.899、0.904 和 0.898，遮盖定义性染色后仍保留判别信息。",
+        "en": "The authors report macro-averaged AUROCs of 0.899, 0.904 and 0.898 across three stain groups, retaining discriminative information after masking the defining stain."
+      },
+      "limit": {
+        "zh": "队列在交叉验证中合并，尚无独立外部或前瞻验证；病理分期关联不等于诊断正确性或患者获益。数据需机构审批，代码和权重仅承诺在论文接收后发布。",
+        "en": "Cohorts are pooled within cross-validation, with no independent external or prospective validation; association with pathology stage is not diagnostic correctness or patient benefit. Data require institutional approval, and code and weights are only promised after acceptance."
+      },
+      "yearKind": {
+        "zh": "预印本",
+        "en": "Preprint"
+      },
+      "yearSource": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368692v1",
+      "yearNote": {
+        "zh": "预印本",
+        "en": "Preprint"
+      }
+    },
+    {
+      "id": "card26",
+      "name": "CARD · Continuous perturbation dynamics",
+      "year": 2026,
+      "domain": "causal",
+      "evidence": "benchmark",
+      "venue": "bioRxiv · Nov 30 · Preprint",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.11.26.769387v1",
+      "plain": {
+        "zh": "能否同时建模扰动前状态、局部调控背景与连续响应轨迹，以预测未见干预？",
+        "en": "Can initial state, local regulatory context and continuous response trajectories be modeled jointly to predict unseen interventions?"
+      },
+      "data": {
+        "zh": "5 个公开单细胞扰动数据集，覆盖单基因、双基因、未见干预及以靶基因代理的药物响应任务。",
+        "en": "Five public single-cell perturbation datasets spanning single-gene, dual-gene, unseen-intervention and target-gene-proxy drug-response tasks."
+      },
+      "method": {
+        "zh": "局部调控表示与 rectified-flow 生成模型结合，从未处理状态生成扰动后分布。",
+        "en": "Combines local regulatory representations with rectified-flow generation from untreated to perturbed distributions."
+      },
+      "result": {
+        "zh": "作者报告在五个数据集上优于所比较方法，并减少细胞周期系统偏差对扰动特异响应的影响。",
+        "en": "The authors report improvements over compared methods on five datasets and reduced influence of cell-cycle systematic variation on perturbation-specific responses."
+      },
+      "limit": {
+        "zh": "“因果表示”名称不等于调控边或连续轨迹已被识别；多数终点单细胞数据没有同一细胞的真实时间轨迹。核查时未找到公开代码或可复现最低算力。",
+        "en": "The label “causal representation” does not establish identified regulatory edges or continuous trajectories; most endpoint single-cell data do not track the same cell over time. No public code or reproducible minimum compute was located at review."
+      },
+      "yearKind": {
+        "zh": "预印本",
+        "en": "Preprint"
+      },
+      "yearSource": "https://www.biorxiv.org/content/10.64898/2026.11.26.769387v1",
+      "yearNote": {
+        "zh": "预印本",
+        "en": "Preprint"
+      }
     }
   ],
   "datasets": [
@@ -2981,36 +3171,36 @@
     },
     {
       "id": "gtex",
-      "name": "GTEx",
+      "name": "GTEx · v11",
       "domain": "genome",
-      "format": "GCT · TSV · BED",
+      "format": "GCT · TSV · BED · API",
       "access": "mixed",
       "link": "https://gtexportal.org/home/datasets",
       "plain": {
-        "zh": "连接不同组织的表达和遗传变异。",
-        "en": "Connect gene expression and genetic variation across tissues."
+        "zh": "连接不同组织的表达和遗传变异；v11 用 GENCODE v47 扩展 lncRNA 表达和 QTL 图谱。",
+        "en": "Connect gene expression and genetic variation across tissues; v11 expands lncRNA expression and QTL maps using GENCODE v47."
       },
       "unit": {
-        "zh": "供体、组织样本、基因与 eQTL 关系。",
-        "en": "Donors, tissue samples, genes and eQTL relationships."
+        "zh": "供体、组织样本、基因、剪接事件与 eQTL/sQTL 关系。",
+        "en": "Donors, tissue samples, genes, splicing events and eQTL/sQTL relationships."
       },
       "join": {
-        "zh": "donor / sample、gene、variant、genome build。",
-        "en": "Donor/sample, gene, variant and genome build."
+        "zh": "dataset release、donor / sample、GENCODE versioned gene ID、variant、genome build。",
+        "en": "Dataset release, donor/sample, versioned GENCODE gene ID, variant and genome build."
       },
       "pitfall": {
-        "zh": "个体基因型受控；bulk 信号混合多种细胞，eQTL 不直接证明病因。",
-        "en": "Individual genotypes are controlled; bulk signals mix cells, and eQTLs do not directly prove disease causation."
+        "zh": "公开处理后表达与 QTL 可下载/API 查询；原始序列、完整供体属性和个体基因型受控。bulk 信号混合细胞，QTL 共定位只提供候选证据。",
+        "en": "Processed expression and QTL data are available by download/API; raw sequence, full donor attributes and individual genotypes are controlled. Bulk signals mix cells, and QTL colocalization provides candidate evidence only."
       },
-      "year": 2010,
+      "year": 2026,
       "yearKind": {
-        "zh": "项目启动",
-        "en": "Project launch"
+        "zh": "v11 数据与 lncRNA QTL 更新",
+        "en": "v11 data and lncRNA QTL update"
       },
-      "yearSource": "https://www.nimh.nih.gov/news/science-updates/2010/nih-launches-genotype-tissue-expression-project",
+      "yearSource": "https://www.biorxiv.org/content/10.64898/2026.11.29.770051v1",
       "yearNote": {
-        "zh": "项目启动",
-        "en": "Project launch"
+        "zh": "v11 用 GENCODE v47 重新定量成人 GTEx，并扩展 lncRNA eQTL/sQTL；原始序列和完整供体信息仍受控。",
+        "en": "v11 requantifies adult GTEx with GENCODE v47 and expands lncRNA eQTL/sQTL maps; raw sequence and full donor information remain controlled."
       }
     },
     {
@@ -3870,6 +4060,68 @@
       }
     },
     {
+      "name": "CellGemma",
+      "kind": "model",
+      "link": "https://huggingface.co/google/cellgemma-e4b",
+      "input": {
+        "zh": "基线表达排序、药物/基因/细胞因子/临床处理描述，以及数据集均值响应。",
+        "en": "Ranked baseline expression, a drug/gene/cytokine/clinical-treatment description and the dataset mean response."
+      },
+      "output": {
+        "zh": "相对均值的残余差异基因排序；配套解码器输出连续表达与 log-fold change。",
+        "en": "A ranked residual differential-gene list beyond the mean; bundled decoders output continuous expression and log-fold change."
+      },
+      "open": {
+        "zh": "模型权重、13 个解码器和文档以 Apache-2.0 发布；输入训练数据仍遵循各原始数据条款。",
+        "en": "Model weights, 13 decoders and documentation are released under Apache-2.0; source training data retain their original terms."
+      },
+      "limit": {
+        "zh": "研究用途，不能用于诊断或患者决策。bfloat16 约需 18 GB 显存；4-bit 可用于 16 GB 演示，但精度尚未正式评测。",
+        "en": "For research, not diagnosis or patient decisions. bfloat16 uses about 18 GB VRAM; 4-bit can support 16 GB demos, but accuracy has not been formally benchmarked."
+      },
+      "year": 2026,
+      "yearKind": {
+        "zh": "预印本",
+        "en": "Preprint"
+      },
+      "yearSource": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "yearNote": {
+        "zh": "预印本",
+        "en": "Preprint"
+      }
+    },
+    {
+      "name": "STEP",
+      "kind": "analysis",
+      "link": "https://github.com/childishHU/STEP",
+      "input": {
+        "zh": "H&E TIFF、分割/前景文件、空间 H5AD 与单细胞或多组学参考。",
+        "en": "H&E TIFF, segmentation/foreground files, spatial H5AD and single-cell or multi-omics references."
+      },
+      "output": {
+        "zh": "细胞标签、全切片预测 H5AD、基因–形态关系、模型权重及二维/三维空间图谱。",
+        "en": "Cell labels, whole-section predicted H5AD, gene–morphology relationships, model weights and 2D/3D spatial maps."
+      },
+      "open": {
+        "zh": "代码为 Apache-2.0；论文使用的 20 类公开数据仍各自保留许可和访问条款。",
+        "en": "Code is Apache-2.0; the 20 public data sources used in the paper retain separate licenses and access terms."
+      },
+      "limit": {
+        "zh": "Python 3.10、PyTorch/torch-sparse；可选设备参数但未报告可复现最低硬件。未测区域与模态是预测值，须保留 measured/imputed 标记。",
+        "en": "Python 3.10 with PyTorch/torch-sparse; device selection is supported but no reproducible minimum hardware is reported. Unmeasured regions and modalities are predictions and need measured/imputed labels."
+      },
+      "year": 2026,
+      "yearKind": {
+        "zh": "论文发表",
+        "en": "Paper publication"
+      },
+      "yearSource": "https://www.nature.com/articles/s41588-026-02846-x",
+      "yearNote": {
+        "zh": "论文发表",
+        "en": "Paper publication"
+      }
+    },
+    {
       "name": "Scanpy + AnnData",
       "kind": "analysis",
       "link": "https://scanpy.readthedocs.io/",
@@ -4323,6 +4575,25 @@
         "zh": "资源论文",
         "en": "Resource publication"
       }
+    },
+    {
+      "name": "benchmarks.bio",
+      "url": "https://benchmarks.bio/",
+      "coverage": "agent benchmarks + leaderboards",
+      "desc": {
+        "zh": "生物科研代理的单细胞、空间组学、神经科学及其他可验证任务导航；比较时必须固定模型、执行框架、评测版本和覆盖率。",
+        "en": "Navigation across verifiable single-cell, spatial-omics, neuroscience and other biology-agent tasks; comparisons must pin the model, harness, evaluation revision and coverage."
+      },
+      "year": 2026,
+      "yearKind": {
+        "zh": "目录核查",
+        "en": "Catalog reviewed"
+      },
+      "yearSource": "https://benchmarks.bio/",
+      "yearNote": {
+        "zh": "持续更新的评测集合；2026 为本目录核查年，不代表所有子基准同年发布。",
+        "en": "A changing benchmark suite; 2026 is this catalog review year, not a shared release year for every component."
+      }
     }
   ],
   "domains": {
@@ -4542,6 +4813,7 @@
           "spacedx26",
           "triscope26",
           "adtau26",
+          "stainrobust26",
           "spmscp26",
           "ra-atlas",
           "dkd"
@@ -4580,6 +4852,8 @@
           "cpa",
           "gears",
           "state",
+          "cellgemma26",
+          "card26",
           "linear25",
           "calibration26",
           "perteval"
@@ -4615,6 +4889,7 @@
           "celloracle",
           "scprint",
           "raptorgraph26",
+          "card26",
           "causalbench",
           "active",
           "tcell"
@@ -4649,6 +4924,8 @@
         "ids": [
           "nicheformer",
           "resolvi",
+          "step26",
+          "contexture26",
           "istbiases26",
           "adspatial26",
           "spacedx26",
@@ -4757,6 +5034,7 @@
           "cellbridge26",
           "loki226",
           "consensus26",
+          "stainrobust26",
           "spark"
         ]
       },
@@ -4793,6 +5071,7 @@
           "paper2agent",
           "sciencebuddy",
           "sciworkbench26",
+          "contexture26",
           "smart26",
           "genoar26",
           "pmidagent26"
@@ -5016,6 +5295,21 @@
       },
       {
         "task": {
+          "zh": "CellGemma E4B 推理",
+          "en": "CellGemma E4B inference"
+        },
+        "mode": "reported",
+        "gpu": "1 × 24 GB+",
+        "ram": "—",
+        "disk": "—",
+        "note": {
+          "zh": "官方文档报告 bfloat16 运行约需 18 GB 显存；16 GB GPU 可用 4-bit 演示，但量化精度尚未正式评测。表达解码器是数据集特异的。",
+          "en": "Official documentation reports about 18 GB VRAM for bfloat16; a 16 GB GPU can run a 4-bit demo, but quantized accuracy has not been formally benchmarked. Expression decoders are dataset-specific."
+        },
+        "url": "https://gemma.ai/models/cellgemma/inference/"
+      },
+      {
+        "task": {
           "zh": "SciWorkBench 公开 10 任务",
           "en": "SciWorkBench public ten-task release"
         },
@@ -5123,6 +5417,7 @@
           "advise26",
           "triscope26",
           "adtau26",
+          "stainrobust26",
           "alphagenome",
           "picalm",
           "phgdh"
@@ -5147,12 +5442,14 @@
             "en": "Hold out new conditions/donors; calibrate response metrics with positive controls."
           },
           {
-            "zh": "再比较 GEARS / State / 基础模型，评估不确定性与真正实验收益。",
-            "en": "Then compare GEARS/State/foundation models; assess uncertainty and real experimental utility."
+            "zh": "再比较 GEARS / CellGemma / CARD / State，评估不确定性与真正实验收益。",
+            "en": "Then compare GEARS, CellGemma, CARD and State; assess uncertainty and real experimental utility."
           }
         ],
         "ids": [
           "gears",
+          "cellgemma26",
+          "card26",
           "raptorgraph26",
           "linear25",
           "calibration26",
@@ -5178,8 +5475,8 @@
             "en": "Package validated tools with Paper2Agent; scope code/data permissions."
           },
           {
-            "zh": "再用 SciWorkBench 与引用审计检查工作流和检索瓶颈，并区分自动评分、任务成功与科学发现。",
-            "en": "Then use SciWorkBench and citation audits to test workflow and retrieval bottlenecks, distinguishing automated scores, task success and discovery."
+            "zh": "再用 SciWorkBench、CoAxBench 和引用审计检查工作流与检索瓶颈，并区分自动评分、任务成功与科学发现。",
+            "en": "Then use SciWorkBench, CoAxBench and citation audits to test workflow and retrieval bottlenecks, distinguishing automated scores, task success and discovery."
           }
         ],
         "ids": [
@@ -5188,6 +5485,7 @@
           "paper2agent",
           "sciencebuddy",
           "sciworkbench26",
+          "contexture26",
           "smart26",
           "pmidagent26",
           "genoar26"
